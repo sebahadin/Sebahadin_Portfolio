@@ -1,166 +1,26 @@
+<!-- ============================== index.html ============================== -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sebahadin Denur - Resume</title>
-  <!-- Bootstrap CSS -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- AOS Animation CSS -->
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
-  <!-- Animate.css -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
-  
-  <style>
-    /* General Styles & Theme */
-    body {
-      font-family: 'Montserrat', sans-serif;
-      background: linear-gradient(135deg, #000428, #004e92);
-      color: #fff;
-      margin: 0;
-      padding: 0;
-    }
-    a {
-      color: #fff;
-      text-decoration: none;
-    }
-    a:hover {
-      text-decoration: underline;
-    }
-    /* Navbar styling */
-    .navbar {
-      background: rgba(0, 0, 0, 0.8);
-    }
-    .navbar-brand {
-      font-weight: 700;
-    }
-    /* Header Section */
-    header {
-      background: url('header-bg.jpg') no-repeat center center/cover;
-      position: relative;
-      height: 100vh;
-    }
-    header::after {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: linear-gradient(135deg, rgba(0,0,0,0.8), rgba(0,0,0,0.3));
-    }
-    .header-content {
-      position: relative;
-      z-index: 2;
-      padding-top: 20%;
-      text-align: center;
-    }
-    .profile-img {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      border: 4px solid #fff;
-      object-fit: cover;
-      margin-bottom: 20px;
-      animation: bounceIn 2s;
-    }
-    @keyframes bounceIn {
-      0% {
-        opacity: 0;
-        transform: scale(0.3);
-      }
-      50% {
-        opacity: 1;
-        transform: scale(1.05);
-      }
-      70% {
-        transform: scale(0.9);
-      }
-      100% {
-        transform: scale(1);
-      }
-    }
-    /* Section Titles */
-    .section-title {
-      font-size: 2.5rem;
-      margin-bottom: 30px;
-      border-bottom: 2px solid #fff;
-      display: inline-block;
-      padding-bottom: 10px;
-    }
-    /* Section content */
-    .section {
-      padding: 60px 15px;
-    }
-  
-    .bg-dark-transparent {
-      background: rgba(0, 0, 0, 1);
-      padding: 20px;
-      border-radius: 10px;
-      color: #fff; /* Ensures text inside is white */
-    }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sebahadin Denur – Resume & Portfolio</title>
 
-    /* Responsive adjustments */
-    @media (max-width: 768px) {
-      .header-content {
-        padding-top: 40%;
-      }
-      .section-title {
-        font-size: 2rem;
-      }
-    }
-    /* Smooth scroll animation for nav links */
-    html {
-      scroll-behavior: smooth;
-    }
-    /* Card styles for projects */
-    .project-card {
-      background: rgba(255, 255, 255, 0.1);
-      border: none;
-      border-radius: 10px;
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
-    }
+  <!-- 3rd-party CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet" />
 
-    
-    .project-card {
-    /* Make the background darker (black at 60% opacity) */
-    background: rgba(0, 0, 0, 0.6) !important;
-    color: #fff !important;
-    }
-
-/* Ensure titles and text are definitely white */
-.project-card .card-title,
-.project-card .card-text {
-  color: #fff !important;
-}
-
-    
-    .project-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-    }
-
-    .project-card .card-title,
-    .project-card .card-text {
-      color: #fff !important;
-    }
-    
-    /* Footer styling */
-    footer {
-      background: rgba(0, 0, 0, 0.9);
-      padding: 20px 0;
-      text-align: center;
-    }
-  </style>
+  <!-- Custom styles -->
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Navbar -->
+  <!-- ===== Navbar ===== -->
   <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container">
       <a class="navbar-brand" href="#">Sebahadin Denur</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
               aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -176,123 +36,169 @@
       </div>
     </div>
   </nav>
-  
-  <!-- Header Section -->
+
+  <!-- ===== Header ===== -->
   <header>
     <div class="header-content container text-center text-white" data-aos="fade-down">
-      <img src="profile.png" alt="Profile Picture" class="profile-img">
+      <img src="profile.png" alt="Profile picture" class="profile-img" />
       <h1 class="animate__animated animate__fadeInDown">Sebahadin Denur</h1>
-      <p>New York University, Saadiyat Marina district, ABU DHABI, UAE</p>
+      <p>New York University, Saadiyat Marina District, Abu Dhabi, UAE</p>
       <p>
-        <a href="https://www.linkedin.com/in/sebahadin-denur-435ba1283" target="_blank">LinkedIn Profile</a> | 
-        <a href="https://github.com/sebahadin" target="_blank">GitHub Profile</a>
+        <a href="https://www.linkedin.com/in/sebahadin-denur-435ba1283" target="_blank">LinkedIn</a> | 
+        <a href="https://github.com/sebahadin" target="_blank">GitHub</a>
       </p>
     </div>
   </header>
-  
-  <!-- About Section -->
+
+  <!-- Welcome Message -->
+  <section class="section">
+    <div class="container text-center" data-aos="fade-down">
+      <p style="font-size: 1.2rem; color: #ffffff; margin-bottom: 0;">
+        Thank you for dropping by—I'm glad you're here!
+      </p>
+    </div>
+  </section>
+
+
+
+  <!-- ===== About ===== -->
   <section id="about" class="section">
     <div class="container bg-dark-transparent" data-aos="fade-up">
       <h2 class="section-title text-center">About Me</h2>
       <p>
-        I am a passionate Computer Science student at New York University, with a strong background in research, 
-        cultural leadership, and innovative projects. With hands-on experience in cutting-edge technologies, I strive 
-        to create impactful solutions that merge technology with creativity.
+        I'm Sebahadin, a Computer Science student at NYU Abu Dhabi with minors in Applied Mathematics and Economics. I specialize in software engineering and machine learning, with hands-on experience in building and deploying AI-driven applications using Python, PyTorch, and C++. I have a strong foundation in data structures, algorithms, and problem-solving, and I thrive in collaborative environments where I can contribute to meaningful, real-world solutions.
       </p>
     </div>
   </section>
-  
-  <!-- Education Section -->
+
+  <!-- ===== Education ===== -->
   <section id="education" class="section">
     <div class="container bg-dark-transparent" data-aos="fade-up">
       <h2 class="section-title text-center">Education</h2>
       <div class="row">
         <div class="col-md-6">
           <h4>New York University</h4>
-          <p>Bachelor of Science in Computer Science<br>
-             Expected graduation: 2027<br>
-             Location: Abu Dhabi, UAE</p>
+          <p>B.S. Computer Science &nbsp;|&nbsp; Expected 2027<br />Abu Dhabi, UAE</p>
         </div>
         <div class="col-md-6">
           <h4>School of Tomorrow</h4>
-          <p>High School Diploma<br>
-             September 2018 - May 2022<br>
-             Location: Addis Ababa, Ethiopia</p>
+          <p>High-School Diploma &nbsp;|&nbsp; 2018 – 2022<br />Addis Ababa, Ethiopia</p>
         </div>
       </div>
     </div>
   </section>
-  
-  <!-- Experience Section -->
+
+  <!-- ===== Experience ===== -->
   <section id="experience" class="section">
     <div class="container bg-dark-transparent" data-aos="fade-up">
       <h2 class="section-title text-center">Experience</h2>
+
       <div class="mb-4">
-        <h4>Research Assistant | NYUAD Office of Global Education, Abu Dhabi, UAE</h4>
-        <p><em>February 2024 – December 2024</em></p>
+        <h4>Research Intern – Computer Vision &nbsp;|&nbsp; Istanbul Technical University, Turkey</h4>
+        <p><em>May 2025 – Present</em></p>
         <ul>
-          <li>Conducted in-depth research and gathered pertinent information from core curriculum syllabi.</li>
-          <li>Analyzed course content and student feedback to produce comprehensive “Ways of Seeing” course overviews.</li>
-          <li>Wrote detailed reports on student experiences for enhanced curriculum planning.</li>
+          <li>Reviewed existing insect detection models developed by research institutions such as Cornell University and identified areas for performance enhancement </li>
+          <li>Designed and implemented new computer vision models to detect and classify insect species using PyTorch</li>
         </ul>
       </div>
-      <div>
-        <h4>Vice President | Ethiopian and Eritrean Students Association (EESA) club, NYUAD, UAE</h4>
-        <p><em>May 2024 – December 2024</em></p>
+
+      <div class="mb-4">
+        <h4>Research Assistant &nbsp;|&nbsp; NYUAD Office of Global Education, UAE</h4>
+        <p><em>Feb 2024 – Dec 2024</em></p>
         <ul>
-          <li>Organized cultural events, workshops, and discussions to promote cultural awareness.</li>
-          <li>Developed strategies to boost member engagement and collaborated with student leaders.</li>
+          <li>Conducted in-depth research and gathered pertinent information from core curriculum syllabi to support program evaluation and development.</li>
+          <li>Analyzed course content and student feedback to produce comprehensive "Ways of Seeing" course overviews, highlighting key themes and learning outcomes. Wrote detailed reports on student experiences for each course, providing insights to enhance future curriculum planning.</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Vice President &nbsp;|&nbsp; Ethiopian & Eritrean Students Association (NYUAD)</h4>
+        <p><em>May 2024 – Dec 2024</em></p>
+        <ul>
+          <li>Led cultural events, workshops, and panel discussions to foster community engagement.</li>
         </ul>
       </div>
     </div>
   </section>
-  
- <!-- Projects Section -->
+
+  <!-- ===== Projects ===== -->
   <section id="projects" class="section">
     <div class="container bg-dark-transparent" data-aos="fade-up">
       <h2 class="section-title text-center">Projects</h2>
       <div class="row g-4">
+        <!-- Facial Expression Recognition -->
         <div class="col-md-6" data-aos="zoom-in">
           <div class="card project-card">
-            <img src="project1.jpg" class="card-img-top" alt="CO2 Emissions and Fuel Consumption Analysis">
+            <img src="project5.jpg" class="card-img-top"
+                 alt="Facial Expression Recognition using Deep Learning" />
             <div class="card-body">
-              <h5 class="card-title">CO2 Emissions and Fuel Consumption Analysis</h5>
+              <h5 class="card-title"><b>Facial Expression Recognition using Deep Learning</b> </h5>
               <p class="card-text">
-                Developed an interactive Streamlit web app to analyze vehicle CO2 emissions and fuel consumption trends.
-                Achieved 97% accuracy in CO2 emissions prediction using linear regression.
+                Built and trained a CNN in PyTorch to classify facial expressions
+                with 70 % accuracy on the FER-2013 dataset and webcam-captured
+                data.
               </p>
             </div>
           </div>
         </div>
+
+        <!-- CO₂ Dashboard -->
         <div class="col-md-6" data-aos="zoom-in">
           <div class="card project-card">
-            <img src="project2.jpg" class="card-img-top" alt="Apple Stock Price Prediction using LSTM">
+            <img src="project1.jpg" class="card-img-top"
+                 alt="CO₂ Emissions and Fuel Consumption Analysis" />
             <div class="card-body">
-              <h5 class="card-title">Apple Stock Price Prediction using LSTM</h5>
+              <h5 class="card-title"><b>CO₂ Emissions & Fuel Consumption Analysis</b></h5>
               <p class="card-text">
-                Developed an LSTM-based deep learning model in PyTorch to predict Apple stock prices, achieving a low RMSE.
+                Developed an interactive Streamlit dashboard to analyze vehicle
+                CO₂ trends and achieved a mean absolute error of 11.5 g/km using Linear Regression, versus
+                an average emission of 250.6 g/km.
               </p>
             </div>
           </div>
         </div>
+
+        <!-- Apple Stock Prediction -->
         <div class="col-md-6" data-aos="zoom-in">
           <div class="card project-card">
-            <img src="project3.jpg" class="card-img-top" alt="Multilingual Dictionary">
+            <img src="project2.jpg" class="card-img-top"
+                 alt="Apple Stock Price Prediction using LSTM" />
             <div class="card-body">
-              <h5 class="card-title">Multilingual Dictionary</h5>
+              <h5 class="card-title"><b>Apple Stock Price Prediction with LSTM</b></h5>
               <p class="card-text">
-                Created a multilingual dictionary in C++ with a custom hash table for efficient word translation lookup.
+                Implemented an LSTM model in PyTorch to forecast Apple stock
+                prices, achieving a low RMSE on unseen data.
               </p>
             </div>
           </div>
         </div>
+
+        <!-- Multilingual Dictionary -->
         <div class="col-md-6" data-aos="zoom-in">
           <div class="card project-card">
-            <img src="project4.jpg" class="card-img-top" alt="VR Clothing Store">
+            <img src="project3.jpg" class="card-img-top"
+                 alt="Multilingual Dictionary" />
             <div class="card-body">
-              <h5 class="card-title">VR Clothing Store</h5>
+              <h5 class="card-title"><b>Multilingual Dictionary (C++)</b></h5>
               <p class="card-text">
-                Collaborated on a VR clothing store simulation using Unity and C# to deliver an immersive shopping experience.
+                Designed a dictionary supporting 50 000+ word pairs across
+                English, Spanish, and French via a custom hash-table engine for
+                constant-time look-ups.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- VR Clothing Store -->
+        <div class="col-md-6" data-aos="zoom-in">
+          <div class="card project-card">
+            <img src="project4.jpg" class="card-img-top"
+                 alt="VR Clothing Store" />
+            <div class="card-body">
+              <h5 class="card-title"><b>VR Clothing Store</b></h5>
+              <p class="card-text">
+                Co-developed a Unity-based VR shopping experience with realistic
+                item interaction and an intuitive user interface.
               </p>
             </div>
           </div>
@@ -300,30 +206,38 @@
       </div>
     </div>
   </section>
-  <!-- Skills Section -->
-  <section id="skills" class="section">
-    <div class="container bg-dark-transparent" data-aos="fade-up">
-      <h2 class="section-title text-center">Technical Skills</h2>
-      <div class="row">
-        <div class="col-md-6">
-          <h5>Languages:</h5>
-          <p>Python, C, C++, C#, Java, Dart, Matlab</p>
-        </div>
-        <div class="col-md-6">
-          <h5>Frameworks & Tools:</h5>
-          <p>Flutter, Unity, Git, GitHub, Google Looker Studio, Streamlit</p>
-        </div>
+
+<!-- Skills Section -->
+<section id="skills" class="section">
+  <div class="container bg-dark-transparent" data-aos="fade-up">
+    <h2 class="section-title text-center">Technical Skills</h2>
+
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Languages:</h5>
+        <p>Python, C, C++, C#, Dart, MATLAB</p>
       </div>
-      <div class="row mt-3">
-        <div class="col-md-6">
-          <h5>Machine Learning:</h5>
-          <p>PyTorch, Keras, Scikit-learn, Pandas, NumPy, Matplotlib</p>
-        </div>
+      <div class="col-md-6">
+        <h5>Frameworks &amp; Tools:</h5>
+        <p>Git, GitHub, Docker, Streamlit, Unity, Flutter, Google Looker Studio</p>
       </div>
     </div>
-  </section>
-  
-  <!-- Certifications Section -->
+
+    <div class="row mt-3">
+      <div class="col-md-6">
+        <h5>Machine Learning Libraries:</h5>
+        <p>PyTorch, Keras, Scikit-learn, Pandas, NumPy, Matplotlib</p>
+      </div>
+      <div class="col-md-6">
+        <h5>Data Skills:</h5>
+        <p>Data Analysis, Data Manipulation, Data Cleaning, Feature Engineering, Data Visualization</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== Certifications ===== -->
   <section id="certifications" class="section">
     <div class="container bg-dark-transparent" data-aos="fade-up">
       <h2 class="section-title text-center">Certifications & Awards</h2>
@@ -334,79 +248,54 @@
         </div>
         <div class="col-md-6">
           <h5>Udemy</h5>
-          <p>Data Science Training: Math, Statistics, Python, Advanced Statistics, Machine and Deep Learning<br>
-             Flutter and Dart - The Complete Guide 2024</p>
+          <p>Data Science Training: Math, Statistics, Python, Advanced Statistics in Python, Machine and Deep Learning </p>
+          <p> Flutter & Dart – Complete Guide 2024</p>
         </div>
       </div>
     </div>
   </section>
 
-
-<!-- Contact Section -->
-<section id="contact" class="section">
-  <div class="container bg-dark-transparent" data-aos="fade-up">
-    <h2 class="section-title text-center">Contact Me</h2>
-    <div class="row justify-content-center">
-      <div class="col-md-8">
-        <form id="contactForm" action="thankyou.html" method="POST">
-          <div class="mb-3">
-            <label for="name" class="form-label">Name</label>
-            <input type="text" class="form-control" id="name" placeholder="Your Name" required>
-          </div>
-          <div class="mb-3">
-            <label for="email" class="form-label">Email</label>
-            <input type="email" class="form-control" id="email" placeholder="Your Email" required>
-          </div>
-          <div class="mb-3">
-            <label for="message" class="form-label">Message</label>
-            <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
-          </div>
-          <div class="d-grid">
-            <button type="submit" class="btn btn-primary">Send Message</button>
-          </div>
-        </form>
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section">
+    <div class="container bg-dark-transparent" data-aos="fade-up">
+      <h2 class="section-title text-center">Contact Me</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form id="contactForm" action="thankyou.html" method="POST">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your name" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="Your email" required />
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your message" required></textarea>
+            </div>
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </div>
+          </form>
+        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-  
-  <!-- Footer -->
+  <!-- ===== Footer ===== -->
   <footer>
     <div class="container">
-      <p>&copy; 2025 Sebahadin Denur. All Rights Reserved.</p>
+      <p>&copy; 2025 Sebahadin Denur. All rights reserved.</p>
     </div>
   </footer>
 
-  <script>
-  document.getElementById('contactForm').addEventListener('submit', function(e) {
-    e.preventDefault(); // Prevent the default form submission
-    // Optionally process the form data here (e.g., via AJAX)
-    // After processing, redirect to the thank you page:
-    window.location.href = 'thankyou.html';
-  });
-</script>
-  
-  <!-- Bootstrap Bundle with Popper -->
+  <!-- 3rd-party JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <!-- AOS Animation JS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-  <!-- GSAP Animation JS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
-  <script>
-    AOS.init({
-      duration: 1200,
-      once: true
-    });
-    
-    // GSAP animation for the navbar on load
-    gsap.from(".navbar", {
-      y: -50,
-      opacity: 0,
-      duration: 1
-    });
-    
-    // Additional animations can be added here as needed.
-  </script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
 </body>
 </html>
