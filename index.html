@@ -383,7 +383,9 @@ high-impact engineering solutions.
   <!-- Custom JS -->
   <script src="script.js"></script>
 
-<!-- Chatbase Chatbot Widget -->
+
+
+    <!-- Chatbase Chatbot Widget -->
   <script>
     (function(){
       if (!window.chatbase || window.chatbase("getState") !== "initialized") {
@@ -402,7 +404,7 @@ high-impact engineering solutions.
       const onLoad = function() {
         const script = document.createElement("script");
         script.src = "https://www.chatbase.co/embed.min.js";
-        script.id = "8krseasglv6il6ks20ftiy6hqwlqohg3"; 
+        script.id = "8krseasglv6il6ks20ftiy6hqwlqohg3"; // ✅ Your Chatbase bot ID
         script.domain = "www.chatbase.co";
         document.body.appendChild(script);
       };
@@ -414,7 +416,10 @@ high-impact engineering solutions.
       }
     })();
   </script>
+  <!-- End Chatbase Widget -->
 
+</body>
+</html>
 
 
 
