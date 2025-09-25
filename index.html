@@ -402,7 +402,7 @@ high-impact engineering solutions.
       const onLoad = function() {
         const script = document.createElement("script");
         script.src = "https://www.chatbase.co/embed.min.js";
-        script.id = "Xygn9l5aWqydwUibJIh6R"; // ✅ Your Chatbase bot ID
+        script.id = "Xygn9l5aWqydwUibJIh6R"; 
         script.domain = "www.chatbase.co";
         document.body.appendChild(script);
       };
@@ -415,31 +415,6 @@ high-impact engineering solutions.
     })();
   </script>
 
-  <script>
-  window.addEventListener("load", () => {
-    setTimeout(() => {
-      const frame = document.querySelector("iframe[id^='chatbase']");
-      if (frame) {
-        try {
-          const doc = frame.contentDocument || frame.contentWindow.document;
-          if (doc && doc.body.innerText.includes("chatbot is currently unavailable")) {
-            // Hide the broken widget
-            frame.style.display = "none";
-
-            // Show your custom fallback message
-            const fallback = document.createElement("div");
-            fallback.innerText = "🤖 Bot not available now. Please check back later!";
-            fallback.style = "position: fixed; bottom: 20px; right: 20px; background: #222; color: #fff; padding: 10px 15px; border-radius: 8px; font-size: 14px; z-index: 9999;";
-            document.body.appendChild(fallback);
-          }
-        } catch (err) {
-          // Cross-origin iframe, can't access text
-          console.warn("Unable to check bot error due to cross-origin policy.");
-        }
-      }
-    }, 5000); // Wait 5s for widget to load
-  });
-</script>
 
 
 
