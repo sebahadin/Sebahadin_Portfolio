@@ -50,6 +50,18 @@ header::after {
   100% { transform: scale(1); }
 }
 
+.list-inline-item {
+  margin: 4px 10px 4px 0;
+  padding: 4px 10px;
+  background-color: #1f1f1f;
+  border-radius: 6px;
+  border: 1px solid #444;
+  display: inline-block;
+  color: #ccc;
+  font-size: 0.95rem;
+}
+
+
 /* Sections */
 .section       { padding: 60px 15px; }
 .section-title {
@@ -65,6 +77,28 @@ header::after {
   border-radius: 10px;
   color: #fff;
 }
+
+
+
+
+
+#experience .btn {
+  font-weight: 500;
+  border-radius: 20px;
+  padding: 6px 16px;
+  transition: all 0.3s ease;
+}
+#experience .btn:hover {
+  background-color: #4db8ff;
+  color: #000;
+}
+#experience .btn.active {
+  background-color: #4db8ff;
+  color: #000;
+}
+
+
+
 
 /* Project cards */
 .project-card {
@@ -98,3 +132,95 @@ footer {
 
 /* Smooth scrolling */
 html { scroll-behavior: smooth; }
+
+
+/* Education section tweaks */
+.education-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+
+/* Education text styling consistency */
+.edu-subtitle {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.3rem;
+}
+
+.edu-meta {
+  font-size: 0.95rem;
+  color: #eee;
+}
+
+
+
+
+.education-header h4 {
+  margin-bottom: 0.25rem;
+}
+
+.education-header span {
+  font-size: 0.95rem;
+  color: #ffffff; /* or #f0f0f0 for softer contrast */
+  font-weight: 400;
+}
+
+
+.education-degree {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  color: #ddd;
+}
+
+/* Line spacing consistency */
+ul.list-inline {
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+
+/* Fix spacing and layout in education section */
+.graduation-date {
+  font-size: 0.95rem;
+  color: #ccc !important;
+}
+
+.degree-title {
+  font-size: 1rem;
+  margin-bottom: 0;
+  color: #ddd;
+}
+
+/* Ensure responsive wrapping */
+@media (max-width: 576px) {
+  .d-flex.justify-content-between {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+}
+
+
+
+.skill-tag {
+  display: inline-block;
+  margin: 5px 8px 5px 0;
+  padding: 6px 12px;
+  border: 1px solid #444;
+  border-radius: 20px;
+  background-color: #1a1a1a;
+  color: #ccc;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.skill-tag:hover {
+  background-color: #4db8ff;
+  color: #000;
+  cursor: default;
+}
+
