@@ -8,7 +8,8 @@
   ],
   "workers_dev": true,
   "vars": {
-    "SITE_ORIGIN": "https://sebahadin.github.io"
+    "SITE_ORIGIN": "https://sebahadin.github.io",
+    "RESEND_FROM_EMAIL": "onboarding@resend.dev"
   },
   "ratelimits": [
     {
@@ -22,7 +23,8 @@
   ],
   "secrets": {
     "required": [
-      "MONGODB_URI"
+      "MONGODB_URI",
+      "RESEND_API_KEY"
     ]
   }
 }
