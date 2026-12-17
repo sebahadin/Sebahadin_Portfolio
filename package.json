@@ -1,0 +1,23 @@
+{
+  "name": "sebahadin-portfolio",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.19.0 || >=24.3.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev.js",
+    "dev:api": "wrangler dev --port 8787",
+    "deploy:api": "node scripts/deploy.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "wrangler": "^4.175.0"
+  }
+}

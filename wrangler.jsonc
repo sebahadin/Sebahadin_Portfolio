@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sebahadin-contact",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-08-04",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "workers_dev": true,
+  "vars": {
+    "SITE_ORIGIN": "https://sebahadin.github.io"
+  },
+  "ratelimits": [
+    {
+      "name": "CONTACT_LIMIT",
+      "namespace_id": "49713",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ],
+  "secrets": {
+    "required": [
+      "MONGODB_URI"
+    ]
+  }
+}

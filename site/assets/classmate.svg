@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330">
+ <defs>
+  <linearGradient id="bg" x2=".9" y2="1"><stop stop-color="#c6d5ff"/><stop offset="1" stop-color="#9faffc"/></linearGradient>
+  <linearGradient id="book" x2="1" y2="1"><stop stop-color="#6573ff"/><stop offset="1" stop-color="#283bc8"/></linearGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M0 36V0h36" fill="none" stroke="#fff" opacity=".42"/></pattern>
+  <pattern id="spiral" width="40" height="27" patternUnits="userSpaceOnUse"><circle cx="27" cy="14" r="6" fill="#272d88"/><rect x="2" y="10" width="28" height="9" rx="4" fill="#25296c"/><rect x="2" y="9" width="28" height="6" rx="3" fill="white"/></pattern>
+  <path id="star" d="M0-29Q3-3 25 0Q2 2 0 28Q-2 2-25 0Q-3-3 0-29" fill="#fff"/>
+ </defs>
+ <path fill="url(#bg)" d="M0 0h600v330H0z"/><path fill="url(#grid)" d="M0 0h600v330H0z"/>
+ <g transform="translate(286 168) rotate(-12)">
+  <rect x="-102" y="-113" rx="17" width="223" height="265" fill="#3744bf" opacity=".22"/>
+  <rect x="-110" y="-119" rx="17" width="220" height="257" fill="#172499"/>
+  <rect x="-109" y="-120" rx="15" width="215" height="252" fill="#ecedff"/>
+  <rect x="-112" y="-130" rx="16" width="220" height="254" fill="url(#book)"/>
+  <path d="M-78-128v250" stroke="#293dce" stroke-width="3"/>
+  <path d="M66-130v67l12-10 13 10v-67" fill="#ffdd70"/>
+  <path fill="url(#spiral)" d="M-120-108h40v216h-40z"/>
+  <g fill="#fff"><path d="m-30-35 45-21 46 21-46 20zM-14-22v19q29 18 58 0v-19L15-9Z"/><path stroke="white" stroke-width="4" d="M55-32v27"/></g>
+  <text x="14" y="41" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="30" letter-spacing="-1.5" fill="white">Classmate</text>
+ </g>
+ <use href="#star" x="120" y="104"/><use href="#star" transform="translate(452 240) scale(1.2)"/><use href="#star" transform="translate(490 195) scale(.52)"/>
+</svg>
